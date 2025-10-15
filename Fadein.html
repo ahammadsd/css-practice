@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fade In Example</title>
+  <style> 
+    .fade-in {
+      opacity: 0;                     /* Start invisible */
+      animation: fadeIn 2s forwards;  /* Apply animation */
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <h2 class="fade-in">Hello, I will Fade In!</h2>
+</body>
+</html>

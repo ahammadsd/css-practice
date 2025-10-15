@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>1.Display Flex</h3>
+<div class="container" style="display:flex; border:2px solid black;">
+  <div style="background:lightblue; padding:10px;">Box 1</div>
+  <div style="background:lightgreen; padding:10px;">Box 2</div>
+  <div style="background:lightcoral; padding:10px;">Box 3</div>
+</div>
+<br>
+<h3>2.flex-direction</h3>
+<div class="container" style="display:flex; flex-direction:row; border:2px solid;">
+  <div>Row 1</div><div>Row 2</div><div>Row 3</div>
+</div>
+<div class="container" style="display:flex; flex-direction:column; border:2px solid; margin-top:10px;">
+  <div>Col 1</div><div>Col 2</div><div>Col 3</div>
+</div>
+<br>
+<h3>3.flex-wrap</h3>
+<div class="container" style="display:flex; flex-wrap:wrap; width:200px; border:2px solid;">
+  <div style="flex:0 0 100px; background:lightblue; margin:5px;">A</div>
+  <div style="flex:0 0 100px; background:lightgreen; margin:5px;">B</div>
+  <div style="flex:0 0 100px; background:lightcoral; margin:5px;">C</div>
+  <div style="flex:0 0 100px; background:Blue; margin:5px;">D</div>
+</div>
+<br>
+<h3>4.justify-content</h3>
+<div style="display:flex; justify-content:space-between; border:2px solid;">
+  <div>A</div><div>B</div><div>C</div>
+</div>
+<br>
+<h3>5.Align-Items</h3>
+<div style="display:flex; align-items:center; height:100px; border:2px solid;">
+  <div style="background:lightblue;">A</div>
+  <div style="background:lightgreen; height:60px;">B</div>
+  <div style="background:lightcoral; height:40px;">C</div>
+  <div style="background:black; height:20px;">D</div>
+</div>
+<br>
+<h3>6.Align-content (needs multiple rows)</h3>
+<div style="display:flex; flex-wrap:wrap; align-content:space-around; height:200px; border:2px solid;">
+  <div style="flex:0 0 100px; height:50px; background:lightblue; margin:5px;">1</div>
+  <div style="flex:0 0 100px; height:50px; background:lightgreen; margin:5px;">2</div>
+  <div style="flex:0 0 100px; height:50px; background:lightcoral; margin:5px;">3</div>
+  <div style="flex:0 0 100px; height:50px; background:lightpink; margin:5px;">4</div>
+</div>
+<br>
+<h3>7.order</h3>
+<div style="display:flex; border:2px solid;">
+  <div style="order:3; background:lightblue;">1st</div>
+  <div style="order:1; background:lightgreen;">2nd</div>
+  <div style="order:2; background:lightcoral;">3rd</div>
+</div>
+<br>
+<h3>8.flex-grow</h3>
+<div style="display:flex; border:2px solid;">
+  <div style="flex-grow:1; background:lightblue;">A</div>
+  <div style="flex-grow:2; background:lightgreen;">B (grows double)</div>
+  <div style="flex-grow:1; background:lightcoral;">C</div>
+</div>
+<br>
+<h3>9.Flex-shrink</h3>
+<div style="display:flex; width:200px; border:2px solid;">
+  <div style="flex-shrink:1; width:150px; background:lightblue;">Shrink 1</div>
+  <div style="flex-shrink:3; width:150px; background:lightgreen;">Shrink 3</div>
+</div>
+<br>
+<h3>10. flex-basis</h3>
+<div style="display:flex; border:2px solid;">
+  <div style="flex-basis:100px; background:lightblue;">100px</div>
+  <div style="flex-basis:200px; background:lightgreen;">200px</div>
+</div>
+<br>
+<h3>11.flex (shorthand)</h3>
+<div style="display:flex; border:2px solid;">
+  <div style="flex:1; background:lightblue;">1</div>
+  <div style="flex:2; background:lightgreen;">2 (twice bigger)</div>
+  <div style="flex:1; background:lightcoral;">3</div>
+</div>
+<br>
+</body>
+</html>
